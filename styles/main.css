@@ -1,34 +1,46 @@
 :root {
-    --green-100: #8a9a5b;
-    --green-500: #2a7175;
-    --green-900: #10302a;
+    --cream-100: #fffcf7;
+    --cream-500: #fbf5ea;
+    --cream-900: #e6d5b6;
 
-    --purple-100: #b8a2d9;
-    --purple-500: #7b5391;
-    --purple-900: #3b1f4a;
+    --rose-100: #ebbbbb;
+    --rose-500: #d38c8c;
+    --rose-900: #bb5454;
 
-    --orange-100: #fbf5ea;
-    --orange-500: #f2a066;
-    --orange-900: #e8702a;
+    --orange-100: #f2a066;
+    --orange-500: #e8702a;
+    --orange-900: #a64913;
 
-    --yellow-100: #f9e8c1;
+    --yellow-100: #fbdd97;
     --yellow-500: #f2c14e;
     --yellow-900: #dea112;
 
-    --pink-100: #eec6c6;
-    --pink-500: #d38c8c;
-    --pink-900: #a54848;
+    --green-100: #b9c691;
+    --green-500: #8a9a5b;
+    --green-900: #66792e;
 
-    --fg-color: var(--green-900);
-    --bg-color: var(--orange-100);
-    --link-color: var(--purple-500);
+    --teal-100: #2a7175;
+    --teal-500: #10302a;
+    --teal-900: #09221e;
+
+    --purple-100: #09221e;
+    --purple-300: #b8a2d9;
+    --purple-500: #8e63a5;
+    --purple-700: #3b1f4a;
+    --purple-900: #170820;
+
+    --fg-color: var(--purple-700);
+    --bg-color: var(--cream-100);
+    --bg-2-color: var(--cream-500);
+    --link-color: var(--orange-900);
 }
 
 @media(prefers-color-scheme: dark) {
     :root {
-        --fg-color: var(--orange-100);
-        --bg-color: var(--green-900);
-        --link-color: var(--purple-100);
+        --fg-color: var(--cream-100);
+        --bg-color: var(--teal-500);
+        --bg-2-color: var(--teal-900);
+        --link-color: var(--orange-100);
     }
 }
 
@@ -60,7 +72,7 @@ main {
 }
 
 footer {
-    background-color: color-mix(in oklab, black 5%, var(--bg-color));
+    background-color: var(--bg-2-color);
     align-content: space-between;
     bottom: 0;
     display: flex;
