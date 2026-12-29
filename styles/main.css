@@ -97,12 +97,13 @@ main {
 }
 
 footer {
-    background-color: var(--bg-2-color);
     align-content: space-between;
+    background-color: var(--bg-2-color);
     bottom: 0;
     display: flex;
     flex-flow: row wrap;
     gap: 2em;
+    justify-content: center;
     line-height: 2em;
     min-height: 2em;
     padding: 1em;
@@ -111,17 +112,26 @@ footer {
 
     p {
         flex-grow: 1;
+        font-size: 0.75rem;
         margin: 0;
+        max-width: initial;
     }
 
     ul {
         display: flex;
         flex-flow: wrap;
+        font-size: 1.5rem;
         gap: 1em;
         list-style: none;
         margin: 0;
         padding: 0;
     }
+}
+
+*:focus-visible {
+    border-radius: 0.25rem;
+    outline: 0.25rem solid var(--orange-500);
+    outline-offset: 2px;
 }
 
 .button {
@@ -152,6 +162,7 @@ footer {
         transform var(--duration-expand) var(--ease-out-back);
 }
 
+a:active > i,
 .button:active {
     filter: brightness(95%);
     transform: scale(0.95);
@@ -160,7 +171,14 @@ footer {
         transform var(--duration-collapse) var(--ease-in-out);
 }
 
-.button:focus-visible {
-    outline: 0.25rem solid var(--orange-500);
-    outline-offset: 2px;
+.visually-hidden {
+    border-width: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
 }
