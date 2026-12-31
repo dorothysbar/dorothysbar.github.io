@@ -57,9 +57,13 @@ html,
 body {
     background-color: var(--bg-color);
     color: var(--fg-color);
+    display: flex;
+    flex-direction: column;
     font-family: system-ui, sans-serif;
+    justify-content: space-between;
     margin: 0;
     max-width: 100%;
+    min-height: 100vh;
 }
 
 section {
@@ -113,7 +117,6 @@ main {
 footer {
     align-content: space-between;
     background-color: var(--bg-2-color);
-    bottom: 0;
     display: flex;
     flex-flow: row wrap;
     gap: 2em;
@@ -121,7 +124,6 @@ footer {
     line-height: 2em;
     min-height: 2em;
     padding: 1em;
-    position: fixed;
     width: calc(100% - 2rem); /* FIXME: There has to be a better way */
 
     p {
