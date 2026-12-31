@@ -62,9 +62,7 @@ body {
     max-width: 100%;
 }
 
-a,
-p,
-h1 {
+section {
     max-width: 80ch;
 }
 
@@ -76,9 +74,24 @@ h1 {
     margin-bottom: 1rem;
 }
 
+h2 {
+    font-weight: 500;
+
+    i {
+        margin-right: 0.5rem;
+    }
+
+    + h4 {
+        font-weight: 400;
+        margin-top: -1.25rem;
+        margin-bottom: 0.75rem;
+        opacity: 0.8;
+    }
+}
+
 p {
     margin-top: 0;
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
 }
 
 img {
@@ -90,6 +103,7 @@ main {
     max-width: 100%;
     padding: 1rem;
     justify-self: center;
+    gap: 2rem;
 
     .logo {
         text-align: center;
